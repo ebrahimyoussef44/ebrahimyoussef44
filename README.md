@@ -9,8 +9,12 @@
 - 🏅 IBM SkillsBuild — *Make Agentic AI Work for You* (Nov 2026)
 
 ## Featured project
-### WhatsApp Booking Agent (n8n)
+### [WhatsApp Booking Agent (n8n)](https://github.com/ebrahimyoussef44/whatsapp-booking-agent-n8n)
 A self-hosted n8n workflow that replies to customers on WhatsApp, takes bookings, and keeps inventory in Google Sheets — with a separate AI branch for the admin/cashier to update stock by chat.
+
+## Certificates
+- 🏅 **IBM SkillsBuild — Make Agentic AI Work for You** (Nov 2026) — Credential ID: PLAN-37BFD561DC25 — [View certificate](certificates/ibm-make-agentic-ai-work-for-you.pdf)
+- 🏅 **1 Million Prompters Initiative — Dubai Centre for AI** — Prompt Engineering
 
 ## Skills
 - **Operations & Data:** Excel, Google Sheets, data entry & records, reporting, database updates, logistics coordination, shipment tracking
